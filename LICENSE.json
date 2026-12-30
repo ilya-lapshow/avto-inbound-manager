@@ -1,7 +1,7 @@
 {
   "id": "AS45-643867932FA71724FFD4",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Координатор клиентской поддержки",
   "agent": "avto-inbound-manager",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "95b0357e569545f37181ea542a4d210e33ddaaaf65a051af97608736ecd9c479"
+  "licensee": "public",
+  "terms_sha256": "1204bedcb5c30cfce6d2788e93b0a36bad3d2928d0dc879bbfa97d83570e606c",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

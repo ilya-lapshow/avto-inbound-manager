@@ -1,7 +1,7 @@
 ---
 name: avto-inbound-manager
 description: "Разбери обращение, проверь доступ клиента к нужной услуге и подготовь ответ по действующим условиям поддержки."
-license: "AutoStudio.io | AS45-643867932FA71724FFD4 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-643867932FA71724FFD4 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Координатор клиентской поддержки
 Разбери обращение, проверь доступ клиента к нужной услуге и подготовь ответ по действующим условиям поддержки.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-643867932FA71724FFD4 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-643867932FA71724FFD4 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
